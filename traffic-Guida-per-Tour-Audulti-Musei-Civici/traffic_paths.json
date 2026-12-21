@@ -1,19 +1,13 @@
 [
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/blob/main/SUPPORT.md",
-    "title": "/blob/main/SUPPORT.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici",
     "title": "Overview",
     "count": 2,
     "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/blob/main/CONTRIBUTING.md",
-    "title": "/blob/main/CONTRIBUTING.md",
+    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/blob/main/SUPPORT.md",
+    "title": "/blob/main/SUPPORT.md",
     "count": 2,
     "uniques": 2
   },
@@ -24,26 +18,26 @@
     "uniques": 1
   },
   {
+    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/blob/main/CONTRIBUTING.md",
+    "title": "/blob/main/CONTRIBUTING.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/blob/main/LICENSE",
     "title": "/blob/main/LICENSE",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/blob/main/README.md",
-    "title": "/blob/main/README.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/blob/main/SECURITY.md",
-    "title": "/blob/main/SECURITY.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/commits/main/SUPPORT.md",
     "title": "/commits/main/SUPPORT.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/compare",
+    "title": "/compare",
     "count": 1,
     "uniques": 1
   },
