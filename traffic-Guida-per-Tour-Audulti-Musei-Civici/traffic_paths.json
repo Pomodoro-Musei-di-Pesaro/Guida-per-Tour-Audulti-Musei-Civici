@@ -6,12 +6,6 @@
     "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/actions/workflows/LaTeX_Action.yml",
-    "title": "/actions/workflows/LaTeX_Action.yml",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/blob/main/CODE_OF_CONDUCT.md",
     "title": "/blob/main/CODE_OF_CONDUCT.md",
     "count": 1,
@@ -42,8 +36,20 @@
     "uniques": 1
   },
   {
+    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/pulse",
     "title": "/pulse",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Guida-per-Tour-Audulti-Musei-Civici/tree/main/.github/workflows",
+    "title": "/tree/main/.github/workflows",
     "count": 1,
     "uniques": 1
   }
